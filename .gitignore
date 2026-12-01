@@ -1,0 +1,72 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js build output
+.next
+out
+build
+dist
+next-env.d.ts
+
+# Production
+*.local
+
+# Vercel
+.vercel
+
+# Environment files (keep the example file in git)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Lockfiles from other package managers (this project uses pnpm, so pnpm-lock.yaml stays in git)
+package-lock.json
+yarn.lock
+bun.lock
+bun.lockb
+
+# Editor / IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# TypeScript
+*.tsbuildinfo
+
+# Test / coverage
+coverage
+.nyc_output
+
+# Debug / cache
+.eslintcache
+.cache
+.turbo
+
+# Local AI tooling (uncomment if you do not want these in the repository)
+# .claude
